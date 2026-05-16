@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warenkorb - RedByte Shop</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="cart-page">
+  <main class="cart-main">
+    <header class="product-top">
+      <a class="back-link" href="../index.html">Zurück zur Startseite</a>
+      <p>Warenkorb</p>
+    </header>
+
+    <section class="panel">
+      <h1>Dein Warenkorb</h1>
+      <p class="muted">Wähle ein Produkt und sende deine Bestellung direkt per Formular.</p>
+      <div class="related-track">
+        <a class="related-card" href="products/keychron-k2-v2.html"><img src="../assets/products/keychron-k2-v2.jpg" alt="Keychron K2 V2"><h3>Keychron K2 V2</h3><p>99,99 EUR</p></a>
+        <a class="related-card" href="products/logitech-g915.html"><img src="../assets/products/logitech-g915.jpg" alt="Logitech G915"><h3>Logitech G915</h3><p>189,99 EUR</p></a>
+        <a class="related-card" href="products/logitech-g-pro-x-keyboard.html"><img src="../assets/products/logitech-g-pro-x-keyboard.jpg" alt="Logitech G Pro X Tastatur"><h3>Logitech G Pro X Tastatur</h3><p>149,99 EUR</p></a>
+        <a class="related-card" href="products/corsair-k55.html"><img src="../assets/products/corsair-k55.jpg" alt="Corsair K55"><h3>Corsair K55</h3><p>69,99 EUR</p></a>
+        <a class="related-card" href="products/logitech-mx-master-3s.html"><img src="../assets/products/logitech-mx-master-3s.jpg" alt="Logitech MX Master 3S"><h3>Logitech MX Master 3S</h3><p>99,99 EUR</p></a>
+        <a class="related-card" href="products/logitech-g502-x-wired.html"><img src="../assets/products/logitech-g502-x-wired.jpg" alt="Logitech G502 X Wired"><h3>Logitech G502 X Wired</h3><p>89,99 EUR</p></a>
+        <a class="related-card" href="products/razer-blackwidow-v4.html"><img src="../assets/products/razer-blackwidow-v4.jpg" alt="Razer BlackWidow V4"><h3>Razer BlackWidow V4</h3><p>179,99 EUR</p></a>
+        <a class="related-card" href="products/razer-deathadder-v3.html"><img src="../assets/products/razer-deathadder-v3.jpg" alt="Razer DeathAdder V3"><h3>Razer DeathAdder V3</h3><p>79,99 EUR</p></a>
+        <a class="related-card" href="products/razer-deathadder-essential.html"><img src="../assets/products/razer-deathadder.jpg" alt="Razer DeathAdder"><h3>Razer DeathAdder</h3><p>59,99 EUR</p></a>
+        <a class="related-card" href="products/steelseries-rival-3.html"><img src="../assets/products/steelseries-rival-3.jpg" alt="SteelSeries Rival 3"><h3>SteelSeries Rival 3</h3><p>39,99 EUR</p></a>
+      </div>
+    </section>
+
+    <section class="panel checkout-panel">
+      <h2>Bestellung senden</h2>
+      <form class="login-form" action="mailto:amirowrang81@gmail.com" method="post" enctype="text/plain">
+        <label for="produkt">Produkt</label>
+        <select id="produkt" name="Produkt" required>
+          <option value="">Bitte wählen...</option>
+          <option>Keychron K2 V2 - 99,99 EUR</option>
+          <option>Logitech G915 - 189,99 EUR</option>
+          <option>Logitech G Pro X Tastatur - 149,99 EUR</option>
+          <option>Corsair K55 - 69,99 EUR</option>
+          <option>Logitech MX Master 3S - 99,99 EUR</option>
+          <option>Logitech G502 X Wired - 89,99 EUR</option>
+          <option>Razer BlackWidow V4 - 179,99 EUR</option>
+          <option>Razer DeathAdder V3 - 79,99 EUR</option>
+          <option>Razer DeathAdder - 59,99 EUR</option>
+          <option>SteelSeries Rival 3 - 39,99 EUR</option>
+        </select>
+
+        <label for="menge">Menge</label>
+        <input id="menge" name="Menge" type="number" min="1" value="1" required>
+
+        <label for="name">Vollständiger Name</label>
+        <input id="name" name="Name" required type="text" placeholder="Max Mustermann">
+
+        <label for="adresse">Adresse</label>
+        <input id="adresse" name="Adresse" required type="text" placeholder="Musterstraße 1, Berlin">
+
+        <label for="email">E-Mail</label>
+        <input id="email" name="E-Mail" required type="email" placeholder="name@example.com">
+
+        <button type="submit">Bestellung senden</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
+
+
